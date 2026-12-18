@@ -43,6 +43,8 @@
     min-height:100vh;
     min-height:100dvh;
     letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
   }
   body::before{
     content:"";
@@ -136,10 +138,6 @@
   }
   .cta .go{font-size:16px;line-height:1;transform:translateY(-.5px)}
 
-  .foot-note{
-    margin:18px 2px 0;text-align:center;font-size:12px;color:#7688ae;line-height:1.65;
-  }
-
   /* ── fixed disclosure ── */
   .disclosure{
     position:fixed;left:0;right:0;bottom:0;z-index:10;
@@ -220,10 +218,6 @@
 
     </nav>
 
-    <p class="foot-note">
-      영상에서 소개한 제품을 순서대로 모았어요.<br>
-      가격·재고·배송 정보는 판매 페이지에서 확인해 주세요.
-    </p>
   </main>
 
 </div>
